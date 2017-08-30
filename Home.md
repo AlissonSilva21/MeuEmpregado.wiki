@@ -1,6 +1,5 @@
 #Caso de uso
 ## 1. Diagrama do caso de uso
-alocoooooo jorge
 ## 2. Especificação de caso de uso
 ### 2.1. Atores
 ### 2.2. Pré-condições
