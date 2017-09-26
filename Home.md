@@ -1,10 +1,7 @@
 #Caso de uso
 ## 1. Diagrama do caso de uso
-![](C:\Users\Acer\Desktop\FACEAR\4º Periodo\Projeto Integrador\Documentação)
+![](https://onedrive.live.com/?cid=EE4DE1D833C902CC&id=EE4DE1D833C902CC%21919&parId=EE4DE1D833C902CC%21917&o=OneUp)
 ## 2. Especificação de caso de uso
-### 2.1. Atores
-### 2.2. Pré-condições
-### 2.3. Fluxo principal
-### 2.4. Fluxos alternativos
-### 2.5. Validações e restrições
+
 ## 3. Protótipos de telas
+## 4. Diagrama de Sequencia
