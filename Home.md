@@ -14,6 +14,10 @@
 ![](https://i.imgur.com/jCPNxfQ.png)
 ![](https://i.imgur.com/8BzkCQO.png)
 ## 3. Protótipos de telas
+![](https://i.imgur.com/y9kuMqt.jpg)
+![](https://i.imgur.com/aOVlq27.jpg)
+![](https://i.imgur.com/MQnJiYC.jpg)
+![](https://i.imgur.com/GELMjlh.jpg)
 ## 4. Diagrama de Sequencia
 ![](https://i.imgur.com/HgcOnP1.png)
 ![](https://i.imgur.com/0xeDHgP.png)
